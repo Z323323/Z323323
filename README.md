@@ -6,7 +6,7 @@ Alongside computing I studied mathematics, specializing in the discrete side: nu
 
 At the moment I'm working on independent projects that aren't public yet, and looking for vulnerabilities on [[Cantina](https://cantina.xyz)] and [[Immunefi](https://immunefi.com)].
 
-- THM Security Profile: [[TryHackMe / Z561](https://tryhackme.com/p/Z561)]
+>- THM Security Profile: [[TryHackMe / Z561](https://tryhackme.com/p/Z561)]
 
 ## Notes
 
