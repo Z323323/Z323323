@@ -1,6 +1,6 @@
 ## Hi, I'm Z561
 
-I'm a computer science graduate. I've spent years moving around the IT industry, mostly on the security side, and the last few of them in blockchain.
+I'm a computer science graduate. I've spent years moving around the IT industry, mostly on the security field, and the last few of them in blockchain, focusing on smart contracts.
 
 Alongside computing I studied mathematics, specializing in the discrete side: number theory, group theory, finite (Galois) fields, and algebraic coding theory — the ground cryptography is built on.
 
@@ -10,7 +10,7 @@ At the moment I'm working on independent projects that aren't public yet, and lo
 
 ## Notes
 
-Short write-ups, each one proving a single thing from first principles instead of quoting it. I wrote them mostly to be sure I had actually understood what I was reading, and they are kept self-contained on purpose: no step is left as an exercise.
+These are short write-ups, each one proving a single thing from first principles instead of quoting it. I wrote them mostly to be sure I had actually understood what I was reading, and they are kept self-contained on purpose: no step is left as an exercise.
 
 Each one was written and refined by hand first, and later reviewed with Claude to sharpen the exposition and catch mistakes. They still need further review, and more work in places — the Merkle commitment one above all.
 
