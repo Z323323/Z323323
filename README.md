@@ -35,4 +35,5 @@ They are public for a reason: if you read one and can improve it, open a pull re
 
 Things I built to fix a problem of my own, kept public in case they fix yours too.
 
-- **[[zmd](https://github.com/Z323323/zmd)]** — A minimal Markdown editor for Linux that renders while you type, styled after Claude's built-in editor. I wanted to edit `.md` files on my desktop as comfortably as I do inside Claude, the editors I tried fell short, so I oneshotted this one with Claude Code.
+- **[[zmd](https://github.com/Z323323/zmd)]** — **v1.1.0** · A minimal Markdown editor for Linux and macOS that renders while you type, the way GitHub renders Markdown, styled after Claude's built-in editor. I wanted to edit `.md` files on my desktop as comfortably as I do inside Claude, and the editors I tried fell short.
+  - *New in 1.1.0:* native macOS app; GitHub-style live rendering (tables, KaTeX math, Mermaid diagrams, alerts, footnotes, escapes); nested lists; syntax highlighting for about 190 languages; works with any keyboard layout and input method; faster on large documents. [[Changelog](https://github.com/Z323323/zmd/blob/main/CHANGELOG.md)]
