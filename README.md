@@ -30,3 +30,9 @@ They are public for a reason: if you read one and can improve it, open a pull re
 - **[[complex-numbers-trigonometric-form](https://github.com/Z323323/complex-numbers-trigonometric-form)]** — Why multiplying two complex numbers multiplies their moduli and adds their arguments.
 - **[[quadratic-formula-derivation](https://github.com/Z323323/quadratic-formula-derivation)]** — Completing the square, done carefully, and what the discriminant actually decides.
 - **[[logarithm-rules](https://github.com/Z323323/logarithm-rules)]** — The power, product and quotient rules, each derived from the definition.
+
+## Small tools
+
+Things I built to fix a problem of my own, kept public in case they fix yours too.
+
+- **[[zmd](https://github.com/Z323323/zmd)]** — A minimal Markdown editor for Linux that renders while you type, styled after Claude's built-in editor. I wanted to edit `.md` files on my desktop as comfortably as I do inside Claude, the editors I tried fell short, so I oneshotted this one with Claude Code.
