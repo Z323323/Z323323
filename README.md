@@ -31,7 +31,7 @@ They are public for a reason: if you read one and can improve it, open a pull re
 - **[[quadratic-formula-derivation](https://github.com/Z323323/quadratic-formula-derivation)]** — Completing the square, done carefully, and what the discriminant actually decides.
 - **[[logarithm-rules](https://github.com/Z323323/logarithm-rules)]** — The power, product and quotient rules, each derived from the definition.
 
-## Small tools
+## Small Tools
 
 Things I built to fix a problem of my own, kept public in case they fix yours too.
 
